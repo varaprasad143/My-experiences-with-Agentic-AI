@@ -1,0 +1,55 @@
+site_name: My Experiences with Agentic AI
+site_description: A comprehensive guide to building and implementing agentic AI systems
+site_author: Vara Imandi
+repo_url: https://github.com/YOUR_USERNAME/My-experiences-with-Agentic-AI
+repo_name: My-experiences-with-Agentic-AI
+
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - search.highlight
+    - search.share
+    - search.suggest
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+
+markdown_extensions:
+  - pymdownx.highlight
+  - pymdownx.superfences
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.tabbed
+  - admonition
+  - footnotes
+  - meta
+  - toc:
+      permalink: true
+
+nav:
+  - Home: index.md
+  - Book:
+    - "Module I - Context-Aware LLM Applications": book/chapters/module1.md
+    - "Module II - Vector Database Implementation": book/chapters/module2.md
+    - "Module III - Multi-Agent Systems": book/chapters/module3.md
+    - "Module IV - Agentic Workflow Fundamentals": book/chapters/module4.md
+    - "Module V - Agentic Design Patterns": book/chapters/module5.md
+    - "Module VI - Interoperability and Integration": book/chapters/module6.md
+    - "Module VII - Observability and Monitoring": book/chapters/module7.md
+  - Resources:
+    - Contributing: docs/contributing.md
+    - Code of Conduct: docs/code-of-conduct.md
+    - License: LICENSE 

@@ -1,0 +1,14 @@
+# HTTP Configuration
+http:
+  host: "0.0.0.0"
+  port: "8081"
+
+# API Configuration
+api:
+  basePath: "/api"
+  version: "v1"
+
+# Logging Configuration
+logging:
+  level: "INFO"
+  file: "logs/airfarespotter.log" 
